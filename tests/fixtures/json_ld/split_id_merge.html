@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Split @id Blocks Merged Across Scripts</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://example.com/#org",
+    "name": "Classic Cuts Barber",
+    "telephone": "+1-609-555-0190"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarberShop",
+    "@id": "https://example.com/#org",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14 Palmer Sq",
+      "addressLocality": "Princeton",
+      "addressRegion": "NJ",
+      "postalCode": "08542"
+    },
+    "openingHours": "Tu-Sa 09:00-19:00",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 40.3504,
+      "longitude": -74.6615
+    }
+  }
+  </script>
+</head>
+<body><h1>Classic Cuts Barber</h1></body>
+</html>

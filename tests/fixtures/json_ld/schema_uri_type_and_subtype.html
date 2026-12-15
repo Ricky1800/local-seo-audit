@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Schema URI Prefixed Type</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["https://schema.org/Organization", "https://schema.org/MedicalClinic"],
+    "name": "Princeton Family Clinic",
+    "telephone": "+1-609-555-0177",
+    "address": {
+      "@type": "https://schema.org/PostalAddress",
+      "streetAddress": "500 Bunn Dr",
+      "addressLocality": "Princeton",
+      "addressRegion": "NJ",
+      "postalCode": "08540"
+    },
+    "openingHours": "Mo-Fr 08:30-17:30",
+    "geo": {
+      "@type": "https://schema.org/GeoCoordinates",
+      "latitude": 40.3711,
+      "longitude": -74.6512
+    }
+  }
+  </script>
+</head>
+<body><h1>Princeton Family Clinic</h1></body>
+</html>
