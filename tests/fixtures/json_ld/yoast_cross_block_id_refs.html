@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Yoast + RankMath Cross-Block @id References</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://example.com/#website",
+        "url": "https://example.com/",
+        "publisher": {"@id": "https://example.com/#business"}
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://example.com/#webpage",
+        "isPartOf": {"@id": "https://example.com/#website"},
+        "about": {"@id": "https://example.com/#business"}
+      },
+      {
+        "@type": ["Organization", "Electrician"],
+        "@id": "https://example.com/#business",
+        "name": "Spark Electric NJ",
+        "telephone": "+1-609-555-0180",
+        "mainEntityOfPage": {"@id": "https://example.com/#webpage"},
+        "address": {"@id": "https://example.com/#address"},
+        "geo": {"@id": "https://example.com/#geo"},
+        "openingHoursSpecification": [{"@id": "https://example.com/#hours"}]
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "PostalAddress",
+        "@id": "https://example.com/#address",
+        "streetAddress": "300 Mercer St",
+        "addressLocality": "Princeton",
+        "addressRegion": "NJ",
+        "postalCode": "08540"
+      },
+      {
+        "@type": "GeoCoordinates",
+        "@id": "https://example.com/#geo",
+        "latitude": 40.3412,
+        "longitude": -74.6689
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "@id": "https://example.com/#hours",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "17:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body><h1>Spark Electric NJ</h1></body>
+</html>
